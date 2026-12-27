@@ -5,15 +5,14 @@ Daily practice and assignments from the Capgemini training.
 ## Branches
 - `main`: overview and daily log
 - `dev`: empty project skeleton
-- `feature/*`: topic-wise solutions
+- `feature/core-programming`: solutions in topic-wise folders
 
 ## Commit format
 `[Harsha] <keyword>: <short description>`
 
 ## Daily log
-| Date | Branch | Work done | Issues faced |
+| Date | Topic folder | Work done | Issues faced |
 | --- | --- | --- | --- |
-| 24-12-2026 | feature/programming-element | Practice programs (5 assisted and 5 self problems in Java) | None |
-| 24-12-2026 | feature/programming-element-labs | Level 1 and Level 2 lab practice submission docs (.docx) | None |
-| 25-12-2026 | feature/control-flow | Control Flow Level 1, 2, and 3 lab practice docs (.docx) | None |
-| 25-12-2026 | feature/arrays | Arrays Level 1 and Level 2 lab practice docs (.docx) | None |
+| 24-12-2026 | programmingelement | Assisted & self problems (Java) and Level 1 & Level 2 lab practice docs (.docx) | None |
+| 25-12-2026 | controlflow | Control Flow Level 1, 2, and 3 lab practice docs (.docx) | None |
+| 25-12-2026 | arrays | Arrays Level 1 and Level 2 lab practice docs (.docx) | None |
