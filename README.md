@@ -13,6 +13,7 @@ Daily practice and assignments from the Capgemini training.
 ## Daily log
 | Date | Topic folder | Work done | Issues faced |
 | --- | --- | --- | --- |
-| 24-12-2026 | programmingelement | Assisted & self problems (Java) and Level 1 & Level 2 lab practice docs (.docx) | None |
+| 24-12-2026 | practiceproblems | Assisted & self problems (10 Java programs) | None |
+| 24-12-2026 | programmingelement | Programming Elements Level 1 and Level 2 lab practice docs (.docx) | None |
 | 25-12-2026 | controlflow | Control Flow Level 1, 2, and 3 lab practice docs (.docx) | None |
 | 25-12-2026 | arrays | Arrays Level 1 and Level 2 lab practice docs (.docx) | None |
