@@ -17,3 +17,4 @@ Daily practice and assignments from the Capgemini training.
 | 24-12-2026 | programmingelement | Programming Elements Level 1 and Level 2 lab practice docs (.docx) | None |
 | 25-12-2026 | controlflow | Control Flow Level 1, 2, and 3 lab practice docs (.docx) | None |
 | 25-12-2026 | arrays | Arrays Level 1 and Level 2 lab practice docs (.docx) | None |
+| 28-12-2026 | methods | Methods Level 1, 2, and 3 lab practice docs (.docx) | None |
